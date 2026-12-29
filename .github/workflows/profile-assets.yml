@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - "scripts/generate-profile-assets.mjs"
+      - "scripts/icons.json"
       - ".github/workflows/profile-assets.yml"
 
 permissions:
