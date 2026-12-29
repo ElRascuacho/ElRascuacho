@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="316" viewBox="0 0 1200 316" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isaac Mateo González Reina — Software Engineering, Full-Stack, Applied AI &amp; DevOps">
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 0.9; transform: scale(1); }
+      50% { opacity: 0.25; transform: scale(1.8); }
+    }
+    .pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulse 2.8s ease-in-out infinite;
+    }
+  </style>
+  <defs>
+    <radialGradient id="glowA-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 48) rotate(135) scale(460 320)">
+      <stop stop-color="#10B981" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(860 280) rotate(180) scale(360 220)">
+      <stop stop-color="#06B6D4" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#0F172A" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="frame-light">
+      <rect x="0.5" y="0.5" width="1199" height="315" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-light)">
+    <rect width="1200" height="316" rx="20" fill="#F8FAFC"/>
+    <rect width="1200" height="316" fill="url(#glowA-light)"/>
+    <rect width="1200" height="316" fill="url(#glowB-light)"/>
+    <rect x="760" y="0" width="440" height="316" fill="url(#dots-light)"/>
+
+    <g stroke="#059669" stroke-opacity="0.14" fill="none">
+      <circle cx="1068" cy="158" r="88" stroke-width="1"/>
+      <circle cx="1068" cy="158" r="144" stroke-width="1" stroke-dasharray="4 8"/>
+      <circle cx="1068" cy="158" r="204" stroke-width="1"/>
+      <line x1="948" y1="158" x2="1188" y2="158" stroke-width="1"/>
+      <line x1="1068" y1="38" x2="1068" y2="278" stroke-width="1"/>
+    </g>
+    <circle cx="1068" cy="158" r="4.5" fill="#059669"/>
+
+    <circle class="pulse-ring" cx="62" cy="64" r="6" fill="#059669" fill-opacity="0.35"/>
+    <circle cx="62" cy="64" r="4" fill="#059669"/>
+    <text x="78" y="68" fill="#059669" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.4">ELRASCUACHO  ·  ECUADOR</text>
+
+    <text x="56" y="138" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2">Isaac Mateo González Reina</text>
+    <text x="56" y="180" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Software Engineering · Full-Stack · Applied AI · DevOps</text>
+
+    <line x1="56" y1="208" x2="820" y2="208" stroke="#E2E8F0" stroke-width="1"/>
+
+    <g transform="translate(56 232)">
+      <rect width="204" height="34" rx="17" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="102" y="21" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500">ULEAM · Ing. en Software</text>
+    </g>
+    <g transform="translate(272 232)">
+      <rect width="232" height="34" rx="17" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="116" y="21" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500">VPS · AWS · GCP · Cloudflare</text>
+    </g>
+    <g transform="translate(516 232)">
+      <rect width="186" height="34" rx="17" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="93" y="21" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500">Play Store · App Store</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="315" rx="20" stroke="#E2E8F0" stroke-width="1"/>
+</svg>
